@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>MY-PORTFOLIO</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="utolity.css">
+    </head>
+
+    <body style="background-color: black;">
+        <video autoplay muted loop id="myVideo">
+            <source src="10130349-hd_1920_1080_30fps.mp4" type="video/mp4">
+        </video>
+        <div class=" right border">
+            <div class="nav ">
+                <a href="About.html">About Me</a>
+                <a href="contact.html">Contact</a>
+                <a href="projects.html">Projects</a>
+                <a href="Skill.html">Skills</a>
+            </div>
+            <div class="bottomsection">
+
+                <h2 id="typing" style="margin-left: 450px; color: aqua;"></h2>
+
+
+
+
+                <!-- right section animation -->
+                <section class="home" id="home">
+                    <div class="home-content">
+                        <h3>Hello, It's Me</h3>
+                        <div class="perple">SHIVAM</div>
+                        <span id="element"></span>
+                        <p>Cybersecurity Learner 🔒 | BCA Graduate 🎓<br>|| Building secure & modern web solutions 🚀||
+                        </p>
+
+                        <!-- //social-media -->
+
+                        <div class="resume" style="margin-top: 8px; margin-left: 40px;">
+                            <a href="Shivam_Kumar.pdf">Download Resume</a>
+                        </div>
+
+
+
+
+
+
+                        <div class="floating-icons">
+                            <span><a href="https://www.instagram.com/_shi_vans/">
+                                    <img src="instagram-50.png" alt=""
+                                        style="width: 30px; height: 30px; border-radius: 10px;">
+                                </a></span>
+                            <span><a href="https://www.linkedin.com/in/shivam-kumar-0a7ab0290/"><img
+                                        src="linkedin-94.png" alt=""
+                                        style="width: 30px; height: 30px; border-radius: 10px;">
+                                </a></span>
+                            <span>
+                                <a href=""><img src="facebook-50.png" alt=""
+                                        style="width: 30px; height: 30px; border-radius: 10px;"></a>
+                            </span>
+                            <span><a href=""><img src="github-100.png" alt=""
+                                        style="width: 30px; height: 30px; border-radius: 10px;"></a></span>
+                        </div>
+
+                    </div>
+
+                    <!-- Right Side Image -->
+                    <div class="home-img">
+                        <img src="shivam1st.jpg" alt="">
+                    </div>
+                </section>
+
+                <div>
+                    <img src="chair.png" style="width: 200px; height: 200px; margin-top: -120px; margin-left: 120px;">
+                </div>
+
+
+                <div class="footer">
+                    <div class="copyright"">
+                            <h6>Legal</h6>
+                            <h6>Privacy Policy</h6>
+                            <h6>Safety & Privacy Center</h6>
+                            <h6>About Ads</h6>
+                        </div>
+                        <div class=" copyrightsec">&#169RashiPvtLtd</div>
+                </div>
+            </div>
+        </div>
+        </div>
+        <script>
+
+            function myFunction() {
+                if (video.paused) {
+                    video.play();
+                    btn.innerHTML = "Pause";
+                } else {
+                    video.pause();
+                    btn.innerHTML = "Play";
+                }
+            }
+        </script>
+        <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+        <script>
+            var typed = new Typed('#element', {
+                strings: ['And💻 ', 'I Am Frontend Developer🚀'],
+                typeSpeed: 50,
+            });
+        </script>
+
+
+
+        <script>
+            const text = ["⚡WelCome To My🌐 PortFolio.............."];
+            let charIndex = 0;
+
+            function typeEffect() {
+                if (charIndex <= text[0].length) {
+                    document.getElementById("typing").innerHTML =
+                        text[0].substring(0, charIndex) + (charIndex % 2 ? "|" : "");
+                    charIndex++;
+                    setTimeout(typeEffect, 150);
+                } else {
+                    // 1 second baad text hata do
+                    setTimeout(() => {
+                        document.getElementById("typing").innerHTML = "";
+                    }, 1000);
+                }
+            }
+            typeEffect();
+        </script>
+
+
+    </body>
+
+</html>

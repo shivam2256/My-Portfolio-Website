@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>About</title>
+    </head>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #190404;
+        }
+
+        .container {
+
+            height: 70%;
+            padding: 10px;
+            width: 90%;
+            margin-top: 6px;
+            margin-left: 20px;
+            border-radius: 10px;
+            background-color: #33219d;
+            box-shadow: 20px 10px 20px #0398fba7, inset -40px -40px 100px #ffffff06;
+            color: whitesmoke;
+            font-size: larger;
+            align-items: center;
+            overflow-y: scroll;
+            scrollbar-width: thin;
+            scrollbar-color: #0398fba7 transparent;
+        }
+
+        .container h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .container ul {
+            list-style-type: square;
+            margin-left: 20px;
+        }
+
+        .container ul li {
+            margin-bottom: 10px;
+        }
+
+        @keyframes example {
+            from {
+                color: rgb(5, 245, 245);
+            }
+
+            to {
+                color: rgb(247, 144, 115);
+            }
+
+            to {
+                color: rgb(147, 159, 244);
+            }
+
+            to {
+                color: rgb(94, 245, 245);
+            }
+
+            to {
+                color: rgb(232, 86, 246);
+            }
+        }
+
+        #element {
+            color: aqua;
+        }
+
+        .perple {
+            display: flex;
+            color: rgb(231, 248, 0);
+            width: 130px;
+            height: 40px;
+            background-color: #12074f;
+            animation-name: example;
+            animation-duration: 10s;
+            font-size: 26PX;
+            font-weight: bold;
+            justify-content: center;
+            align-items: center;
+            border-radius: 10px;
+            margin-top: 10px;
+            margin-left: 470px;
+
+        }
+    </style>
+
+    <body>
+        <section id="about">
+            <div class="container">
+                <div class="perple">
+                    About Me
+                </div>
+
+                <span id="element"></span>
+
+
+                <p>
+                    Hi, I'm <b>Shivam</b> 👋. I am a passionate <b>Frontend Developer</b> with a strong
+                    interest in <b>Cybersecurity</b>. I have completed my <b>Bachelor of Computer Applications (BCA)</b>
+                    and gained hands-on experience through internships at <b>Octanet Pvt Ltd</b> and <b>Great
+                        Learning</b>.
+                </p>
+                <p>
+                    I enjoy creating responsive and user-friendly web applications using
+                    <b>HTML, CSS, JavaScript</b>, and modern frameworks. Along with development, I am
+                    exploring <b>Cybersecurity</b> to build secure and scalable applications.
+                </p>
+                <p>
+                    🚀 My goal is to become a full-stack developer and cybersecurity expert,
+                    contributing to innovative projects that make technology safer and accessible.
+                </p>
+
+            </div>
+
+
+
+        </section>
+
+        <script>
+            var typed = new Typed('#element', {
+                strings: ['WELCOME TO ', 'MY PORTFOLIO'],
+                typeSpeed: 70,
+            });
+        </script>
+        <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+        <script>
+
+            function myFunction() {
+                if (video.paused) {
+                    video.play();
+                    btn.innerHTML = "Pause";
+                } else {
+                    video.pause();
+                    btn.innerHTML = "Play";
+                }
+            }
+        </script>
+    </body>
+
+</html>
