@@ -1,138 +1,223 @@
+
 <!DOCTYPE html>
 <html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rashi Digital Solutions — Web development, modern digital experiences and creative technology solutions.">
+  <title>Rashi Digital Solutions | Building Digital Experiences</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
 
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>MY-PORTFOLIO</title>
-        <link rel="stylesheet" href="style.css">
-        <link rel="stylesheet" href="utolity.css">
-    </head>
+  <div class="background-glow glow-one"></div>
+  <div class="background-glow glow-two"></div>
 
-    <body style="background-color: black;">
-        <video autoplay muted loop id="myVideo">
-            <source src="10130349-hd_1920_1080_30fps.mp4" type="video/mp4">
-        </video>
-        <div class=" right border">
-            <div class="nav ">
-                <a href="About.html">About Me</a>
-                <a href="contact.html">Contact</a>
-                <a href="projects.html">Projects</a>
-                <a href="Skill.html">Skills</a>
-            </div>
-            <div class="bottomsection">
+  <header class="navbar">
+    <a href="#home" class="logo">
+      <span class="logo-icon">R</span>
+      <span>RASHI<span class="accent"> DIGITAL</span>
+      <small>SOLUTIONS</small></span>
+    </a>
 
-                <h2 id="typing" style="margin-left: 450px; color: aqua;"></h2>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu"
+      aria-expanded="false">☰</button>
 
+    <nav id="navMenu">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact" class="nav-cta">Let's Talk ↗</a>
+    </nav>
+  </header>
 
-
-
-                <!-- right section animation -->
-                <section class="home" id="home">
-                    <div class="home-content">
-                        <h3>Hello, It's Me</h3>
-                        <div class="perple">SHIVAM</div>
-                        <span id="element"></span>
-                        <p>Cybersecurity Learner 🔒 | BCA Graduate 🎓<br>|| Building secure & modern web solutions 🚀||
-                        </p>
-
-                        <!-- //social-media -->
-
-                        <div class="resume" style="margin-top: 8px; margin-left: 40px;">
-                            <a href="Shivam_Kumar.pdf">Download Resume</a>
-                        </div>
-
-
-
-
-
-
-                        <div class="floating-icons">
-                            <span><a href="https://www.instagram.com/_shi_vans/">
-                                    <img src="instagram-50.png" alt=""
-                                        style="width: 30px; height: 30px; border-radius: 10px;">
-                                </a></span>
-                            <span><a href="https://www.linkedin.com/in/shivam-kumar-0a7ab0290/"><img
-                                        src="linkedin-94.png" alt=""
-                                        style="width: 30px; height: 30px; border-radius: 10px;">
-                                </a></span>
-                            <span>
-                                <a href=""><img src="facebook-50.png" alt=""
-                                        style="width: 30px; height: 30px; border-radius: 10px;"></a>
-                            </span>
-                            <span><a href=""><img src="github-100.png" alt=""
-                                        style="width: 30px; height: 30px; border-radius: 10px;"></a></span>
-                        </div>
-
-                    </div>
-
-                    <!-- Right Side Image -->
-                    <div class="home-img">
-                        <img src="shivam1st.jpg" alt="">
-                    </div>
-                </section>
-
-                <div>
-                    <img src="chair.png" style="width: 200px; height: 200px; margin-top: -120px; margin-left: 120px;">
-                </div>
-
-
-                <div class="footer">
-                    <div class="copyright"">
-                            <h6>Legal</h6>
-                            <h6>Privacy Policy</h6>
-                            <h6>Safety & Privacy Center</h6>
-                            <h6>About Ads</h6>
-                        </div>
-                        <div class=" copyrightsec">&#169RashiPvtLtd</div>
-                </div>
-            </div>
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-content reveal">
+        <div class="eyebrow">
+          <span class="status-dot"></span>
+          DIGITAL INNOVATION · CREATIVE TECHNOLOGY
         </div>
+
+        <h1>We Build<br>
+          <span class="gradient-text">Digital Futures.</span>
+        </h1>
+
+        <p class="hero-description">
+          We turn ideas into meaningful digital experiences through
+          thoughtful design, modern websites and technology.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#services" class="button primary">Explore Services ↗</a>
+          <a href="#about" class="button secondary">Discover Our Story</a>
         </div>
-        <script>
 
-            function myFunction() {
-                if (video.paused) {
-                    video.play();
-                    btn.innerHTML = "Pause";
-                } else {
-                    video.pause();
-                    btn.innerHTML = "Play";
-                }
-            }
-        </script>
-        <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+        <div class="hero-note">
+          <span class="line"></span>
+          CREATIVE THINKING. SMARTER SOLUTIONS.
+        </div>
+      </div>
 
-        <script>
-            var typed = new Typed('#element', {
-                strings: ['And💻 ', 'I Am Frontend Developer🚀'],
-                typeSpeed: 50,
-            });
-        </script>
+      <div class="hero-visual reveal">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit orbit-three"></div>
 
+        <div class="tech-card">
+          <div class="card-top">
+            <span class="window-dots">● ● ●</span>
+            <span>RDS / DIGITAL LAB</span>
+          </div>
 
+          <div class="brand-symbol">R<span>.</span></div>
 
-        <script>
-            const text = ["⚡WelCome To My🌐 PortFolio.............."];
-            let charIndex = 0;
+          <div class="visual-title">Ideas into reality<span>_</span></div>
+          <div class="code-line"><i>01</i> Design with purpose</div>
+          <div class="code-line"><i>02</i> Develop with precision</div>
+          <div class="code-line"><i>03</i> Deliver with impact</div>
 
-            function typeEffect() {
-                if (charIndex <= text[0].length) {
-                    document.getElementById("typing").innerHTML =
-                        text[0].substring(0, charIndex) + (charIndex % 2 ? "|" : "");
-                    charIndex++;
-                    setTimeout(typeEffect, 150);
-                } else {
-                    // 1 second baad text hata do
-                    setTimeout(() => {
-                        document.getElementById("typing").innerHTML = "";
-                    }, 1000);
-                }
-            }
-            typeEffect();
-        </script>
+          <div class="card-bottom">
+            <span>CREATIVE TECHNOLOGY</span>
+            <span class="live-dot"></span>
+          </div>
+        </div>
 
+        <div class="floating-tag tag-top">✦ CREATIVE</div>
+        <div class="floating-tag tag-bottom">{"</>"} DEVELOPMENT</div>
+      </div>
+    </section>
 
-    </body>
+    <section class="trust-strip">
+      <span>DESIGN</span><span>✦</span>
+      <span>DEVELOPMENT</span><span>✦</span>
+      <span>DIGITAL SOLUTIONS</span><span>✦</span>
+      <span>INNOVATION</span>
+    </section>
 
+    <section class="section about" id="about">
+      <div class="section-label">01 / ABOUT US</div>
+
+      <div class="about-grid">
+        <h2>Technology with<br><span class="gradient-text">a human vision.</span></h2>
+        <div>
+          <p class="section-copy">
+            Rashi Digital Solutions is a digital brand focused on creating
+            useful, modern and engaging online experiences. Our goal is to
+            help ideas take shape through thoughtful design and technology.
+          </p>
+          <p class="muted">
+            We believe great digital work starts with understanding the
+            problem, building the right solution and continuously improving it.
+          </p>
+          <a href="#contact" class="text-link">Let's build something meaningful ↗</a>
+        </div>
+      </div>
+    </section>
+    
+    
+    <section class="section services" id="services">
+      <div class="section-label">02 / WHAT WE DO</div>
+      <div class="section-heading">
+        <h2>Solutions that Drive Growth</h2>
+        <p>Creative thinking meets practical technology.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card reveal">
+          <div class="service-icon"></div>
+          <span class="service-number">01</span>
+          <h3>Web Development</h3>
+          <p>Responsive, fast, and modern websites built for performance.</p>
+          <span class="service-arrow"></span>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-icon"></div>
+          <span class="service-number">02</span>
+          <h3>UI / UX Design</h3>
+          <p>Clean, intuitive interfaces designed to enhance user engagement.</p>
+          <span class="service-arrow"></span>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-icon"></div>
+          <span class="service-number">03</span>
+          <h3>Digital Solutions</h3>
+          <p>Practical digital tools and strategies for evolving businesses.</p>
+          <span class="service-arrow"></span>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-icon"></div>
+          <span class="service-number">04</span>
+          <h3>E-Commerce</h3>
+          <p>Scalable online stores built to maximize sales and user experience.</p>
+          <span class="service-arrow"></span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="section-label">03 / SELECTED WORK</div>
+      <div class="section-heading">
+        <h2>Ideas brought to life.</h2>
+        <p>Concepts that show what's possible with thoughtful digital design.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card project-purple reveal">
+          <div class="project-art">
+            <div class="mock-window">
+              <div class="mock-bar">● ● ●</div>
+              <div class="mock-content">
+                <span>YOUR NEXT BIG IDEA</span>
+                <div class="mock-shape"></div>
+                <div class="mock-lines"></div>
+              </div>
+            </div>
+          </div>
+          <div class="project-meta"><span>01 / WEB CONCEPT</span><span>✦</span></div>
+          <h3>Modern Business Website</h3>
+          <p>A concept for a clear and professional online presence.</p>
+        </article>
+
+        <article class="project-card project-blue reveal">
+          <div class="project-art">
+            <div class="market-tiles">
+              <div>◈<small>Discover</small></div>
+              <div>⌘<small>Create</small></div>
+              <div>↗<small>Connect</small></div>
+            </div>
+          </div>
+          <div class="project-meta"><span>02 / PLATFORM CONCEPT</span><span>✦</span></div>
+          <h3>Digital Marketplace</h3>
+          <p>A marketplace concept designed to connect buyers and creators.</p>
+        </article>
+      </div>
+      <p class="disclaimer">Concept previews only. These are not claims of completed client projects.</p>
+    </section>
+
+    <section class="cta-section" id="contact">
+      <div class="cta-orb"></div>
+      <div class="section-label">04 / GET IN TOUCH</div>
+      <h2>Have an idea?<br><span class="gradient-text">Let's shape it.</span></h2>
+      <a class="button primary" href="https://wa.me/919576962308" target="_blank" rel="noopener noreferrer">
+        Chat on WhatsApp →
+      </a>
+      <p>Tell us what you want to build. Let's explore the possibilities together.</p>
+      <a class="button primary" href="mailto:adarshvashishtha12@gmail.com?subject=Project%20Inquiry">
+        Discuss a Project ↗
+      </a>
+      <p class="disclaimer">Replace this example email with your verified business email before publishing.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#home" class="logo">
+      <span class="logo-icon">R</span>
+      <span>RASHI<span class="accent"> DIGITAL</span><small>SOLUTIONS</small></span>
+    </a>
+    <p>Building digital experiences with purpose.</p>
+    <span>© <span id="year"></span> Rashi Digital Solutions</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
 </html>
